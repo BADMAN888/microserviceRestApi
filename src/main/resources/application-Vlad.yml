@@ -1,0 +1,17 @@
+server:
+  port: 9120
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: RestApi
+    password: RestApi
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: Europe/Kyiv
